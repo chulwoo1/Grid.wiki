@@ -1,6 +1,6 @@
 Welcome to the Grid wiki!
 ***
-**Benchmarking**
+**Single node CPU Benchmarking**
 
 * [Ivy bridge](https://github.com/paboyle/Grid/wiki/Ivy-bridge--benchmarking-results)
 * Haswell
@@ -8,3 +8,13 @@ Welcome to the Grid wiki!
 * KNL if someone gets me access!
 
 ***
+**Thread Scaling**
+***
+**MPI scaling**
+***
+**Some compiler comparisons**
+* clang++
+* clang-omp++
+* iclc
+* icpc -fopenmp
+
