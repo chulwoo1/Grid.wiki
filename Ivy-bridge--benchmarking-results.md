@@ -68,7 +68,9 @@ Compiler: Clang++ 3.5 -O3 -mavx
     32		3.36e+07  		14.7		7.35
 
 ***
+
 **Complex 3x3 matrix multiplies**
+
 ***
     bash$ ./benchmarks/Grid_su3
     Grid is setup to use 1 threads
@@ -140,10 +142,15 @@ Compiler: Clang++ 3.5 -O3 -mavx
     20		3.46e+07   		17.4		17.4
     22		5.06e+07   		16.5		16.5
     24		7.17e+07   		16.9		16.9''
+
 ***
+
 ** clang++-omp **
+
 ***
+
 ** Wilson **
+
     ./benchmarks/Grid_wilson --dslash-opt --omp 4
     Grid is setup to use 4 threads
     norm result 4.88357e+06
@@ -152,8 +159,11 @@ Compiler: Clang++ 3.5 -O3 -mavx
     norm diff   3.47484e-08
 
 ** SU3 (redacted for brevity; this code is memory bound even for 1 thread)**
+
 Test system has 25.6 GB/s peak memory system [source: ark.intel.com] 
-Hey Intel! Best way to improve performance is to increase memory bandwidth :)
+
+Intel: Best way to improve performance is to increase memory bandwidth :)
+
     ====================================================================================================
     = Benchmarking SU3xSU3  z= x*y
     ====================================================================================================
@@ -172,7 +182,8 @@ Hey Intel! Best way to improve performance is to increase memory bandwidth :)
     22		5.06e+07    		20.2		18.5
     24		7.17e+07    		20.4		18.7
 
-** Memory Bandwidth ** 
+**Memory Bandwidth** 
+
 Again redacted because it is relatively uninteresting to list all cases.
 
     ./benchmarks/Grid_memory_bandwidth --omp 4
