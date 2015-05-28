@@ -5,16 +5,16 @@ Compiler: Clang++ 3.5 -O3 -mavx
 ***
 **Wilson Dirac Operator**
 ***
-bash$ ./benchmarks/Grid_wilson --dslash-opt
-Grid is setup to use 1 threads
-norm result 4.88357e+06
-norm ref    4.88357e+06
-mflop/s =   17431.3
-norm diff   3.47484e-08
+    bash$ ./benchmarks/Grid_wilson --dslash-opt
+    Grid is setup to use 1 threads
+    norm result 4.88357e+06
+    norm ref    4.88357e+06
+    mflop/s =   17431.3
+    norm diff   3.47484e-08
 ***
 **Memory bandwidth [similar to STREAM2]**
 ***
-Grid is setup to use 1 threads
+``Grid is setup to use 1 threads
 ====================================================================================================
 = Benchmarking fused AXPY bandwidth
 ====================================================================================================
@@ -65,12 +65,12 @@ Grid is setup to use 1 threads
 20		5.12e+06  		19.3		9.65
 24		1.06e+07  		16.3		8.17
 28		1.97e+07  		14.9		7.46
-32		3.36e+07  		14.7		7.35
+32		3.36e+07  		14.7		7.35''
 
 ***
 **Complex 3x3 matrix multiplies**
 ***
-bash$ ./benchmarks/Grid_su3
+``bash$ ./benchmarks/Grid_su3
 Grid is setup to use 1 threads
 ====================================================================================================
 = Benchmarking SU3xSU3  x= x*y
@@ -139,5 +139,5 @@ Grid is setup to use 1 threads
 18		2.27e+07   		17.6		17.6
 20		3.46e+07   		17.4		17.4
 22		5.06e+07   		16.5		16.5
-24		7.17e+07   		16.9		16.9
+24		7.17e+07   		16.9		16.9''
 ***
