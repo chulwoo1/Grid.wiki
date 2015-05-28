@@ -141,3 +141,52 @@ Compiler: Clang++ 3.5 -O3 -mavx
     22		5.06e+07   		16.5		16.5
     24		7.17e+07   		16.9		16.9''
 ***
+** clang++-omp **
+***
+** Wilson **
+    ./benchmarks/Grid_wilson --dslash-opt --omp 4
+    Grid is setup to use 4 threads
+    norm result 4.88357e+06
+    norm ref    4.88357e+06
+    mflop/s =   62760.1
+    norm diff   3.47484e-08
+
+** SU3 (redacted for brevity; this code is memory bound even for 1 thread)**
+Test system has 25.6 GB/s peak memory system [source: ark.intel.com] 
+Hey Intel! Best way to improve performance is to increase memory bandwidth :)
+    ====================================================================================================
+    = Benchmarking SU3xSU3  z= x*y
+    ====================================================================================================
+    L  		bytes			GB/s		 GFlop/s
+    ----------------------------------------------------------
+    2		3.46e+03    		3.06		2.8
+    4		5.53e+04    		33.4		30.6
+    6		2.8e+05    		50.7		46.5
+    8		8.85e+05    		56.7		51.9
+    10		2.16e+06    		47.7		43.7
+    12		4.48e+06    		51.2		46.9
+    14		8.3e+06    		35.6		32.6
+    16		1.42e+07    		23.4		21.5
+    18		2.27e+07    		20.2		18.6
+    20		3.46e+07    		20.2		18.5
+    22		5.06e+07    		20.2		18.5
+    24		7.17e+07    		20.4		18.7
+
+** Memory Bandwidth ** 
+Again redacted because it is relatively uninteresting to list all cases.
+
+    ./benchmarks/Grid_memory_bandwidth --omp 4
+    Grid is setup to use 4 threads
+    ====================================================================================================
+    = Benchmarking a*x + y bandwidth
+    ====================================================================================================
+    L  		bytes			GB/s		Gflop/s
+    ----------------------------------------------------------
+    4		2.46e+04   		16.2		2.69
+    8		3.93e+05   		53.3		8.88
+    12		1.99e+06   		54.7		9.12
+    16		6.29e+06   		49.3		8.21
+    20		1.54e+07   		24.3		4.05
+    24		3.19e+07   		20.2		3.37
+    28		5.9e+07   		20.5		3.42
+    32		1.01e+08   		20.3		3.38
