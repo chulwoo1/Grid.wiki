@@ -145,11 +145,11 @@ Compiler: Clang++ 3.5 -O3 -mavx
 
 ***
 
-** clang++-omp **
+**clang++-omp**
 
 ***
 
-** Wilson **
+**Wilson**
 
     ./benchmarks/Grid_wilson --dslash-opt --omp 4
     Grid is setup to use 4 threads
@@ -158,7 +158,9 @@ Compiler: Clang++ 3.5 -O3 -mavx
     mflop/s =   62760.1
     norm diff   3.47484e-08
 
-** SU3 (redacted for brevity; this code is memory bound even for 1 thread)**
+**SU3**
+
+(redacted for brevity; this code is memory bound even for 1 thread)
 
 Test system has 25.6 GB/s peak memory system [source: ark.intel.com] 
 
