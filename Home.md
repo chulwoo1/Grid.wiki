@@ -15,6 +15,6 @@ Welcome to the Grid wiki!
 **Some compiler comparisons**
 * clang++
 * clang-omp++
-* iclc
+* icpc
 * icpc -fopenmp
 
