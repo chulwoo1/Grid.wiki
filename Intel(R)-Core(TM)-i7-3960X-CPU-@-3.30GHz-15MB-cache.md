@@ -1,4 +1,5 @@
 **Memory bandwidth**
+***
     ./Grid_memory_bandwidth
     Grid is setup to use 1 threads
     ====================================================================================================
