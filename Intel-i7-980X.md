@@ -69,7 +69,8 @@ Compiler: Clang++ 3.5 -O3 -msse4
     32              3.36e+07                22.5            11.3
 ***
 
-SU3 matrix multiply
+**SU3 matrix multiply**
+
     Grid/benchmarks$ ./Grid_su3
     Grid is setup to use 1 threads
     ====================================================================================================
