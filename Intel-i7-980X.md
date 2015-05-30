@@ -16,8 +16,8 @@ Compiler: Clang++ 3.5 -O3 -msse4
 
 **Memory bandwidth**
 ***
-/Grid/benchmarks$ ./Grid_memory_bandwidth
-Grid is setup to use 1 threads
+    /Grid/benchmarks$ ./Grid_memory_bandwidth
+    Grid is setup to use 1 threads
     ====================================================================================================
     = Benchmarking fused AXPY bandwidth
     ====================================================================================================
