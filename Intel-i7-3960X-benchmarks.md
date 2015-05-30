@@ -2,6 +2,16 @@ Processor: Intel i7 3960X CPU @ 3.30GHz 15MB cache
 
 Using AVX v1
 
+**Wilson operator**
+***
+    ./Grid_wilson --dslash-opt
+    Grid is setup to use 1 threads
+    norm result 4.88357e+06
+    norm ref    4.88357e+06
+    mflop/s =   20870.2
+    norm diff   3.47484e-08
+***
+
 
 **Memory bandwidth**
 ***
