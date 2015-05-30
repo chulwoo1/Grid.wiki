@@ -1,3 +1,6 @@
+Processor: Intel i7 3960X CPU @ 3.30GHz 15MB cache
+
+
 **Memory bandwidth**
 ***
     ./Grid_memory_bandwidth
