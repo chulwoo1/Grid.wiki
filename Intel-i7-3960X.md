@@ -1,5 +1,7 @@
 Processor: Intel i7 3960X CPU @ 3.30GHz 15MB cache
 
+Using AVX v1
+
 
 **Memory bandwidth**
 ***
