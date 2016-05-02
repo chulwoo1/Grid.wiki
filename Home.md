@@ -30,6 +30,14 @@ automake --add-missing
 autoreconf -f
 ```
 
+* How to generate a call graph with gprof and gprof2dot
+    1. compile and link the library and main program with an additional -pg option
+    2. run the program as usual. A file gmon.out will be written
+    3. parse the file using “gprof” to see the call graphs
+    4. gprof -p <exe> > flat.out will generate the flat call graph output
+    5. visualize the call graph with a python script gprof2dot: gprof <exe> | gprof2dot > call-graph.dot
+    6. convert the dot file into different formats: dot -Tpdf call-graph.dot > call-graph.pdf
+
 **Single node CPU Benchmarking**
 
 * [Ivy bridge](https://github.com/paboyle/Grid/wiki/Ivy-bridge--benchmarking-results)
