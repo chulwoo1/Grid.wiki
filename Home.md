@@ -22,6 +22,13 @@ LDFLAGS="-L$BOOST_ROOT/lib -lboost_random -lboost_system" \
 --enable-precision=single --enable-simd=DEBUG  
 make
 ```
+
+**Alternative for generating Grid configure
+
+automake --add-missing
+autoreconf -f
+
+
 **Single node CPU Benchmarking**
 
 * [Ivy bridge](https://github.com/paboyle/Grid/wiki/Ivy-bridge--benchmarking-results)
