@@ -25,9 +25,10 @@ make
 
 **Alternative for generating Grid configure
 
+```
 automake --add-missing
 autoreconf -f
-
+```
 
 **Single node CPU Benchmarking**
 
