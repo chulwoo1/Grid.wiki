@@ -17,7 +17,7 @@ cd ..
 mkdir build  
 cd build  
 ../Grid/configure CXX=pgc++ \
-CXXFLAGS="-I$BOOST_ROOT/include --c++11 -w -O3 -Mnounroll" \
+CXXFLAGS="-DBOOST_RANLUX -I$BOOST_ROOT/include --c++11 -w -O3 -Mnounroll" \
 LDFLAGS="-L$BOOST_ROOT/lib -lboost_random -lboost_system" \
 --enable-precision=single --enable-simd=DEBUG  
 make
