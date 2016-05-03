@@ -23,6 +23,13 @@ LDFLAGS="-L$BOOST_ROOT/lib -lboost_random -lboost_system" \
 make
 ```
 
+* To build with OpenACC pragmas
+```
+../Grid/configure CXX=pgc++ \
+CXXFLAGS="-acc -Minfo=accel -DBOOST_RANLUX -I$BOOST_ROOT/include --c++11 -O3 -Mnounroll" \
+LDFLAGS="-L$BOOST_ROOT/lib -lboost_random -lboost_system" \
+--enable-precision=single --enable-simd=DEBUG  
+```
 **Alternative for generating Grid configure
 
 ```
