@@ -63,3 +63,7 @@ autoreconf -f
 * icpc
 * icpc -fopenmp
 
+NOTIFICATIONS:
+```
+PGI_ACC_NOTIFY=3 ./Test_cayley_even_odd 2>&1 | tee run
+```
